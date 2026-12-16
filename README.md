@@ -2,6 +2,8 @@
  · 
  · 
  · 
+
+ 
 I build full-stack products end-to-end — relational schema design, REST APIs, decoupled frontends, automated testing, and structured AI orchestration — and I document what I build so a team can pick it up without me in the room. My focus is shipping reliable production systems that handle real operational workflows, not just CRUD that works in a demo. Based in Medellín, Colombia (UTC-5).
 
 🚀 In Production
